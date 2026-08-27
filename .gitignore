@@ -1,0 +1,21 @@
+# Quelldateien des BSI gehören nicht in dieses Repository
+XML_Kompendium_*.xml
+*.pdf
+
+# Erzeugte Markdown-Fassung ebenfalls nicht
+ausgabe/
+output/
+IT-Grundschutz-Kompendium-*/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editoren und Betriebssysteme
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
